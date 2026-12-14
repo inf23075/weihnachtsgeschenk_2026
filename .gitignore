@@ -1,8 +1,11 @@
-# Nur die verschlüsselte Seite, diese Datei und die README kommen ins Repo.
-# Alles andere (Quellcode, Fotos, Tickets, Passwort, Plan) bleibt lokal.
+# Nur die verschlüsselten Seiten, diese Datei und die README kommen ins Repo.
+# Alles andere (Quellcode, Fotos, Tickets, Passwörter, Plan) bleibt lokal.
 /*
 !/.gitignore
 !/README.md
 !/docs/
 /docs/*
 !/docs/index.html
+!/docs/*/
+/docs/*/*
+!/docs/*/index.html

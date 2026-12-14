@@ -1,12 +1,12 @@
 # Private Seite
 
-Diese Seite ist verschlüsselt (StatiCrypt, AES). Ohne Link oder Passwort ist der Inhalt nicht lesbar.
+Diese Seiten sind verschlüsselt (StatiCrypt, AES). Ohne Link oder Passwort ist der Inhalt nicht lesbar.
 
 ---
 
 ## Anleitung (für mich)
 
-Im Repo liegen nur `docs/index.html` (verschlüsselt), `.gitignore` und diese README.
+Im Repo liegen nur die verschlüsselten Seiten (`docs/index.html`, `docs/<pfad>/index.html`), `.gitignore` und diese README.
 Quellcode, Fotos, Tickets, Passwort und Plan bleiben lokal.
 
 ### 1. Einmalig: Node.js installieren
@@ -33,8 +33,7 @@ Erwartete Fotonamen: `01-anreise`, `02-entspannen` (+ `-gag`), `03-hotel`,
 (Karte 3 + 4) zusammen. Die Seite bietet je einen Button pro Tag an.
 
 ### 3. Texte ausfüllen
-In `src/index.html` alle Stellen mit `class="todo"` ersetzen (in der Vorschau gelb gestrichelt),
-dazu den mit ✏️ markierten Link zur Restaurant-Liste.
+In `src/index.html` alle Stellen mit `class="todo"` ersetzen (in der Vorschau gelb gestrichelt).
 
 ### 4. Vorschau ansehen
 
@@ -93,4 +92,7 @@ Den QR-Code mit dem Handy scannen und in **Samsung Internet** und **Chrome** pr�
 Umschlag öffnen, Foto-Umschalter, Navigation, Ticket-Download (Datei unter Eigene Dateien → Downloads).
 
 ### Später etwas ändern
-Dateien in `src/` anpassen, `node build.mjs`, dann `git add docs/index.html`, `git commit`, `git push`.
+Dateien anpassen, `node build.mjs`, dann `git add docs`, `git commit`, `git push`.
+
+
+Weitere Geschenkseiten: Anleitung in `geschenke/LIESMICH.md` (nur lokal).
